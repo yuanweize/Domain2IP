@@ -7,6 +7,9 @@ A fast and simple Python tool for batch domain name to IP address resolution wit
 [![Python 3.6+](https://img.shields.io/badge/python-3.6+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+<p align="center"><a href="docs/assets/resolution-workflow.svg"><img src="docs/assets/resolution-workflow.svg" width="100%" alt="Domain input, worker pool, collection and output files"></a></p>
+<p align="center"><sub>Source-derived batch resolution workflow / 根据源码绘制的批量域名解析流程。</sub></p>
+
 ## Features ✨ / 功能特点
 
 - **Fast parallel processing** / **快速并行处理** - Resolve multiple domains simultaneously / 同时解析多个域名
